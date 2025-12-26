@@ -1,0 +1,1 @@
+This project focuses on predicting customer churn using machine learning techniques. It analyzes customer behavior and historical data to identify patterns that indicate the likelihood of a customer leaving a service. The goal is to help businesses improve retention strategies by making data-driven decisions.
